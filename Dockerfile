@@ -2,7 +2,7 @@ FROM python:3.15-alpine
 
 # Install Nova
 RUN apk --no-cache add curl
-RUN curl -L "https://github.com/FairwindsOps/nova/releases/download/v3.12.4/nova_3.12.4_linux_amd64.tar.gz" > nova.tar.gz && \
+RUN curl -L "https://github.com/FairwindsOps/nova/releases/download/v3.12.5/nova_3.12.5_linux_amd64.tar.gz" > nova.tar.gz && \
   tar -xvf nova.tar.gz && \
   mv nova /usr/local/bin/
 
